@@ -15,8 +15,8 @@ class WadulGusDarResource extends Resource
 {
     protected static ?string $model = WadulGusDar::class;
     protected static ?string $navigationIcon = 'heroicon-o-chat-bubble-left-right';
-    protected static ?string $navigationLabel = 'Wadul Gus Dar';
-    protected static ?string $pluralModelLabel = 'Wadul Gus Dar';
+    protected static ?string $navigationLabel = 'Wadul Ning Tun';
+    protected static ?string $pluralModelLabel = 'Wadul Ning Tun';
     protected static ?int $navigationSort = 1;
 
     public static function getNavigationBadge(): ?string

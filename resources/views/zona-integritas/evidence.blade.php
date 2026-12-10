@@ -39,7 +39,7 @@
         @else
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             @foreach ($pokjas as $i => $pokja)
-            <a href="{{ $pokja->gdrive_url }}" target="_blank" rel="noopener noreferrer"
+            <a href="#" rel="noopener noreferrer"
                 class="group bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:shadow-lg hover:border-green-200 transition-all duration-300 flex flex-col"
                 data-aos="fade-up" data-aos-duration="600" data-aos-delay="{{ $i * 80 }}">
 
@@ -55,14 +55,6 @@
                 <p class="text-sm text-gray-500 leading-relaxed flex-1">
                     {{ $pokja->description }}
                 </p>
-
-                <div class="mt-5 pt-4 border-t border-gray-100 flex items-center gap-2 text-xs font-semibold"
-                    style="color:#e8521a;">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                    </svg>
-                    <span class="group-hover:underline">Lihat Dokumen di Google Drive</span>
-                </div>
             </a>
             @endforeach
         </div>

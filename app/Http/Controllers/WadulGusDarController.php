@@ -9,7 +9,7 @@ use Illuminate\Http\Request;
 class WadulGusDarController extends Controller
 {
     /**
-     * Tampilkan halaman form Wadul Gus Dar.
+     * Tampilkan halaman form Wadul Ning Tun.
      */
     public function create()
     {
@@ -56,6 +56,6 @@ class WadulGusDarController extends Controller
 
         return redirect()
             ->back()
-            ->with('success', 'Terima kasih, wadul Anda telah kami terima dan akan segera ditindaklanjuti oleh Gus Dar.');
+            ->with('success', 'Terima kasih, wadul Anda telah kami terima dan akan segera ditindaklanjuti oleh Ning Tun.');
     }
 }

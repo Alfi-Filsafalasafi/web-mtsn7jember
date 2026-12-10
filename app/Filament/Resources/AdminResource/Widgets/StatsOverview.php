@@ -35,7 +35,7 @@ class StatsOverview extends BaseWidget
                 ->color($pesanBelumDibaca > 0 ? 'danger' : 'success')
                 ->url($this->safeUrl('filament.admin.resources.contact-messages.index')),
 
-            Stat::make('Wadul Gus Dar Baru', $wadulBaru)
+            Stat::make('Wadul Ning Tun Baru', $wadulBaru)
                 ->description($wadulBaru > 0 ? 'Menunggu tindak lanjut' : 'Tidak ada yang baru')
                 ->descriptionIcon($wadulBaru > 0 ? 'heroicon-m-exclamation-circle' : 'heroicon-m-check-circle')
                 ->color($wadulBaru > 0 ? 'danger' : 'success')

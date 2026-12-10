@@ -29,7 +29,7 @@ return new class extends Migration
             $table->text('message');
             $table->string('attachment')->nullable(); // path foto lampiran
 
-            // Tindak lanjut oleh admin/Gus Dar
+            // Tindak lanjut oleh admin/Ning Tun
             $table->enum('status', ['baru', 'diproses', 'selesai'])->default('baru');
             $table->text('response')->nullable(); // catatan tindak lanjut
             $table->timestamp('responded_at')->nullable();

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Wadul Gus Dar - MTSN 7 Jember')
+@section('title', 'Wadul Ning Tun - MTSN 7 Jember')
 
 @section('content')
 
@@ -13,15 +13,15 @@
     <div class="relative z-10 max-w-7xl mx-auto px-6 text-center" data-aos="fade-up" data-aos-duration="700">
         <span class="text-xs font-semibold uppercase tracking-widest" style="color:#f4a47a;">Layanan Aspirasi</span>
         <h1 class="text-3xl md:text-5xl font-extrabold text-white mt-2 leading-tight">
-            Wadul <span style="color:#f4a47a;">Gus Dar</span>
+            Wadul <span style="color:#f4a47a;">Ning Tun</span>
         </h1>
         <p class="text-green-200 text-sm md:text-base mt-4 max-w-xl mx-auto leading-relaxed">
-            Sampaikan pengaduan, curhat, atau saran Anda kepada Gus Dar. Boleh anonim, akan ditindaklanjuti dengan penuh kerahasiaan.
+            Sampaikan pengaduan, curhat, atau saran Anda kepada Ning Tun. Boleh anonim, akan ditindaklanjuti dengan penuh kerahasiaan.
         </p>
         <div class="flex items-center justify-center gap-2 mt-6 text-xs text-green-300">
             <a href="{{ route('home') }}" class="hover:text-white transition">Beranda</a>
             <span class="text-green-600">/</span>
-            <span class="text-white font-semibold">Wadul Gus Dar</span>
+            <span class="text-white font-semibold">Wadul Ning Tun</span>
         </div>
     </div>
 </section>
@@ -165,7 +165,7 @@
                 </button>
 
                 <p class="text-xs text-gray-400 text-center leading-relaxed">
-                    Kerahasiaan identitas Anda kami jaga. Wadul ini akan diterima dan ditindaklanjuti langsung oleh Gus Dar.
+                    Kerahasiaan identitas Anda kami jaga. Wadul ini akan diterima dan ditindaklanjuti langsung oleh Ning Tun.
                 </p>
             </form>
         </div>

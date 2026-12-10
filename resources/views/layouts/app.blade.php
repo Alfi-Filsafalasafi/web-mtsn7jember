@@ -82,7 +82,7 @@
 
                     $menusAfter = [
                     ['route' => 'contact', 'label' => 'Kontak'],
-                    ['route' => 'wadul-gusdar.create', 'label' => 'Wadul Gus Dar'],
+                    ['route' => 'wadul-gusdar.create', 'label' => 'Wadul Ning Tun'],
                     ];
 
                     $zonaIntegritas = [
@@ -269,7 +269,7 @@
                         <li><a href="{{ route('literasi') }}" class="hover:text-white transition">Literasi</a></li>
                         <li><a href="{{ route('teachers') }}" class="hover:text-white transition">Guru & Staf</a></li>
                         <li><a href="{{ route('contact') }}" class="hover:text-white transition">Kontak</a></li>
-                        <li><a href="{{ route('wadul-gusdar.create') }}" class="hover:text-white transition">Wadul Gus Dar</a></li>
+                        <li><a href="{{ route('wadul-gusdar.create') }}" class="hover:text-white transition">Wadul Ning Tun</a></li>
                     </ul>
                 </div>
                 <div>

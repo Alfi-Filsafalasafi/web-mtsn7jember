@@ -10,7 +10,7 @@ use Illuminate\Support\Facades\Route as RouteFacade;
 
 class LatestWadul extends BaseWidget
 {
-    protected static ?string $heading = 'Wadul Gus Dar Terbaru';
+    protected static ?string $heading = 'Wadul Ning Tun Terbaru';
 
     protected int | string | array $columnSpan = 'full';
 
