@@ -10,6 +10,7 @@ use App\Http\Controllers\LayananController;
 use App\Http\Controllers\WadulGusDarController;
 use App\Http\Controllers\ZonaIntegritasController;
 use App\Http\Controllers\LiterasiController;
+use App\Http\Controllers\PpidController;
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/profil', [ProfileController::class, 'index'])->name('profile');
@@ -37,3 +38,10 @@ Route::post('/wadul-gusdar', [WadulGusDarController::class, 'store'])->name('wad
 Route::get('/zona-integritas/evidence-zi', [ZonaIntegritasController::class, 'evidence'])->name('zona-integritas.evidence');
 Route::get('/zona-integritas/laporan-laporan', [ZonaIntegritasController::class, 'laporan'])->name('zona-integritas.laporan');
 Route::get('/zona-integritas/survei', [ZonaIntegritasController::class, 'survei'])->name('zona-integritas.survei');
+
+Route::prefix('ppid')->group(function () {
+    Route::get('/profil', [PpidController::class, 'profil'])->name('ppid.profil');
+    Route::get('/visi-misi', [PpidController::class, 'visiMisi'])->name('ppid.visi-misi');
+    Route::get('/regulasi', [PpidController::class, 'regulasi'])->name('ppid.regulasi');
+    Route::get('/jam-dan-biaya-layanan', [PpidController::class, 'layanan'])->name('ppid.layanan');
+});

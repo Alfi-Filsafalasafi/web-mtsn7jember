@@ -48,6 +48,7 @@ class DatabaseSeeder extends Seeder
         // Password konfirmasi submit Literasi (default: "literasi")
         $this->call([
             LiterasiPasswordSeeder::class,
+            PpidPageSeeder::class,
         ]);
     }
 }
