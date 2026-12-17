@@ -19,11 +19,11 @@
                         style="background: #e8521a;">!</div>
                 </div>
                 <div class="text-white">
-                    <p class="font-semibold text-sm leading-tight">Penerimaan Peserta Didik Baru (PPDB) 2026</p>
+                    <p class="font-semibold text-sm leading-tight">Penerimaan Murid Baru Madrasah (PMBM) 2027/2028</p>
                     <p class="text-green-300 text-xs mt-0.5">Daftarkan diri sekarang — kuota terbatas!</p>
                 </div>
             </div>
-            <a href="https://ppdb2026.mtsn7jember.sch.id/" target="_blank" rel="noopener"
+            <a href="https://pmbm.mtsn7jember.sch.id/" target="_blank" rel="noopener"
                 class="ppdb-cta-btn flex-shrink-0 flex items-center gap-2 px-5 py-2 rounded-lg font-semibold text-white text-xs transition"
                 style="background: #e8521a;">
                 Daftar Sekarang
@@ -162,9 +162,9 @@
                         </div>
                         @endif
                     </div>
-                    <div class="p-7 flex flex-col flex-1">
+                    <div class="pl-7 flex flex-col flex-1">
                         <div class="flex items-center gap-2 mb-3">
-                            <span class="text-xs font-semibold px-3 py-1 rounded-full"
+                        <span class="text-xs font-semibold px-3 py-1 rounded-full"
                                 style="{{ $featured->category === 'berita' ? 'background:#e8f5e9;color:#1a5c2a;' : 'background:#fff3e0;color:#e8521a;' }}">
                                 {{ ucfirst($featured->category) }}
                             </span>
@@ -201,7 +201,7 @@
                         @endif
                     </div>
                     {{-- Konten --}}
-                    <div class="p-3 flex flex-col justify-center flex-1 min-w-0">
+                    <div class="pl-3 flex flex-col justify-center flex-1 min-w-0">
                         <div class="flex items-center gap-1.5 mb-1 flex-wrap">
                             <span class="text-xs font-semibold px-2 py-0.5 rounded-full flex-shrink-0"
                                 style="{{ $article->category === 'berita' ? 'background:#e8f5e9;color:#1a5c2a;' : 'background:#fff3e0;color:#e8521a;' }}">
