@@ -9,8 +9,19 @@ class PpidLayanan extends Model
 {
     use HasFactory;
 
+    /**
+     * Daftar kategori layanan (dipakai di form admin & filter halaman publik).
+     */
+    public const KATEGORI = [
+        'Siswa'            => 'Siswa',
+        'Pegawai'          => 'Pegawai',
+        'Informasi Publik' => 'Informasi Publik',
+        'Umum'             => 'Umum',
+    ];
+
     protected $fillable = [
         'name',
+        'kategori',
         'hari',
         'jam_buka',
         'jam_tutup',

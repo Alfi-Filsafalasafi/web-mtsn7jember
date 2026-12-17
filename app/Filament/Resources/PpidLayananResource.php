@@ -35,6 +35,14 @@ class PpidLayananResource extends Resource
                 ->maxLength(255)
                 ->columnSpanFull(),
 
+            Forms\Components\Select::make('kategori')
+                ->label('Kategori')
+                ->options(PpidLayanan::KATEGORI)
+                ->default('Umum')
+                ->required()
+                ->native(false)
+                ->columnSpanFull(),
+
             Forms\Components\TextInput::make('hari')
                 ->label('Hari')
                 ->required()
@@ -81,12 +89,21 @@ class PpidLayananResource extends Resource
                     ->label('Layanan')
                     ->searchable()
                     ->wrap(),
+                Tables\Columns\TextColumn::make('kategori')
+                    ->label('Kategori')
+                    ->badge()
+                    ->sortable(),
                 Tables\Columns\TextColumn::make('hari')
                     ->label('Hari'),
                 Tables\Columns\TextColumn::make('jam_layanan')
                     ->label('Jam'),
                 Tables\Columns\TextColumn::make('biaya')
                     ->label('Biaya'),
+            ])
+            ->filters([
+                Tables\Filters\SelectFilter::make('kategori')
+                    ->label('Kategori')
+                    ->options(PpidLayanan::KATEGORI),
             ])
             ->defaultSort('sort_order')
             ->reorderable('sort_order')
